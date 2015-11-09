@@ -29,7 +29,7 @@ Dog.prototype.ageInDogYears = function() {
 We're building towards an interface where we could create a new instances of Dogs so that each one has an individual name and age. 
 
 ```javascript
-var fido = Dog.new("Fido", 7)
+var fido = new Dog("Fido", 7)
 fido.name
 > "Fido"
 fido.age
