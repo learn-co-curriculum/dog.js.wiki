@@ -36,4 +36,28 @@ fido.age
 > 7
 ```
 
+We also should be able to call methods on the instance, the same way we do in Ruby. Here's the same stubbed out `Dog` class in Ruby instead of JS.
+
+```ruby
+class Dog
+  attr_accessor :name, :age
+
+  def initialize(name, age)
+    @name = name
+    @age = age
+  end
+
+  def age_in_years
+  
+  end
+
+  def age_in_days
+  
+  end
+
+  def age_in_dog_years
+  
+  end
+```
+  
 
