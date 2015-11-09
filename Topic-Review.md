@@ -48,16 +48,47 @@ class Dog
   end
 
   def age_in_years
-  
+    self.age
   end
 
   def age_in_days
-  
+    self.age * 365
   end
 
   def age_in_dog_years
-  
+    self.age * 7
   end
+```
+
+First, let's assign the dog's name and age at initialization. 
+
+```javascript
+function Dog(name, age){
+  this.name = name;
+  this.age = age;
+}
+
+```
+
+Now, we can define our methods attached to the prototype. **ASK QUESION** - why can't we just define those methods as part of the constructor? **ANSWER** Because then we'd be loading a new function definition for each instance of our Dog object. Using the prototype, all dogs can share one function definition. 
+
+```javascript
+function Dog(name, age){
+  this.name = name;
+  this.age = age;
+}
+
+Dog.prototype.ageInYears = function() {
+  return this.age;
+};
+
+Dog.prototype.ageInDays = function() {
+  return this.age * 365;
+};
+
+Dog.prototype.ageInDogYears = function() {
+  return this.age * 7;
+};
 ```
   
 
