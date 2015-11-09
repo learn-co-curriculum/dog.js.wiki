@@ -90,5 +90,27 @@ Dog.prototype.ageInDogYears = function() {
   return this.age * 7;
 };
 ```
+
+## BONUS / ALTERNATIVE
+
+Instead of/addition to building out a `Dog` object, build out a `User` object to represent Facebook's user class. 
+
+```javascript
+var User = function(name, age) {
+  this.name = name;
+  this.age = age;
+  this.friends = [];
+  this.poke_count = 0;
+};
+
+User.prototype.getPoked = function() {
+  this.poke_count ++;
+}
+
+User.prototype.pokeFriend = function(friend) {
+  friend.getPoked();
+}
+```
   
+
 
